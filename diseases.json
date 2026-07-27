@@ -1,0 +1,154 @@
+[
+  {
+    "id": "viem-da-day-ruot",
+    "name": "Viêm dạ dày – ruột cấp (Acute gastroenteritis)",
+    "species": ["Chó", "Mèo"],
+    "urgency": "soon",
+    "symptoms": ["nôn", "tiêu chảy", "bỏ ăn", "lừ đừ/mệt mỏi", "đau bụng", "mất nước"],
+    "summary": "Viêm niêm mạc dạ dày–ruột do thức ăn không hợp, nhiễm khuẩn nhẹ hoặc stress. Thường tự giới hạn nhưng phải bù nước.",
+    "diagnostics": ["Khám lâm sàng, đánh giá mức mất nước", "Xét nghiệm phân loại trừ ký sinh trùng/parvo", "Công thức máu nếu nặng"],
+    "medications": [
+      {"drug": "Maropitant (Cerenia)", "dose": "1 mg/kg", "route": "tiêm dưới da (SC) hoặc 2 mg/kg uống", "frequency": "1 lần/ngày", "note": "Chống nôn; dùng theo chỉ định bác sĩ."},
+      {"drug": "Metronidazole", "dose": "10–15 mg/kg", "route": "uống (PO)", "frequency": "2 lần/ngày, 5–7 ngày", "note": "Hỗ trợ tiêu chảy; không dùng kéo dài."},
+      {"drug": "Bù dịch & điện giải", "dose": "theo mức mất nước", "route": "uống hoặc truyền", "frequency": "liên tục", "note": "Quan trọng nhất; ca nặng cần truyền tại phòng khám."}
+    ],
+    "redFlags": ["Nôn/tiêu chảy liên tục trên 24h", "Phân có máu", "Li bì, mất nước nặng"]
+  },
+  {
+    "id": "parvovirus-cho",
+    "name": "Nhiễm Parvovirus (Canine parvovirus)",
+    "species": ["Chó"],
+    "urgency": "emergency",
+    "symptoms": ["nôn", "tiêu chảy có máu", "bỏ ăn", "lừ đừ/mệt mỏi", "sốt", "mất nước"],
+    "summary": "Bệnh do virus rất nguy hiểm ở chó con chưa tiêm phòng đủ. Tỷ lệ tử vong cao nếu không điều trị kịp thời.",
+    "diagnostics": ["Test nhanh phân parvo (SNAP)", "Công thức máu (thường giảm bạch cầu)", "Điện giải đồ"],
+    "medications": [
+      {"drug": "Điều trị hỗ trợ tại phòng khám", "dose": "theo phác đồ", "route": "truyền dịch, kháng sinh, chống nôn", "frequency": "theo bác sĩ", "note": "KHÔNG tự điều trị tại nhà. Đưa đến bác sĩ ngay."}
+    ],
+    "redFlags": ["Mọi ca nghi parvo đều cần đến bác sĩ ngay lập tức"]
+  },
+  {
+    "id": "ky-sinh-trung-duong-ruot",
+    "name": "Ký sinh trùng đường ruột (giun, sán)",
+    "species": ["Chó", "Mèo"],
+    "urgency": "monitor",
+    "symptoms": ["tiêu chảy", "sụt cân", "bụng chướng", "nôn ra giun"],
+    "summary": "Nhiễm giun đũa/giun móc/sán dây, phổ biến ở vật nuôi chưa tẩy giun định kỳ.",
+    "diagnostics": ["Xét nghiệm phân tìm trứng giun"],
+    "medications": [
+      {"drug": "Fenbendazole", "dose": "50 mg/kg", "route": "uống (PO)", "frequency": "1 lần/ngày x 3 ngày", "note": "Phổ rộng, tương đối an toàn."},
+      {"drug": "Praziquantel", "dose": "theo cân nặng", "route": "uống hoặc tiêm", "frequency": "1 liều, lặp theo hướng dẫn", "note": "Đặc trị sán dây."}
+    ],
+    "redFlags": ["Sụt cân nhanh", "Thiếu máu", "Bụng chướng nặng"]
+  },
+  {
+    "id": "viem-da-di-ung",
+    "name": "Viêm da dị ứng (Allergic dermatitis)",
+    "species": ["Chó", "Mèo"],
+    "urgency": "monitor",
+    "symptoms": ["ngứa/gãi nhiều", "rụng lông", "đỏ da", "nổi mẩn"],
+    "summary": "Phản ứng dị ứng với bọ chét, thức ăn hoặc môi trường; gây ngứa mạn tính, dễ bội nhiễm da.",
+    "diagnostics": ["Khám da, cạo da tìm ghẻ", "Thử loại trừ dị nguyên (thức ăn/môi trường)"],
+    "medications": [
+      {"drug": "Diphenhydramine", "dose": "2–4 mg/kg", "route": "uống (PO)", "frequency": "2–3 lần/ngày", "note": "Kháng histamine, hiệu quả hạn chế; hỏi bác sĩ về liều cho mèo."},
+      {"drug": "Thuốc bôi corticoid nhẹ", "dose": "lượng nhỏ", "route": "bôi tại chỗ", "frequency": "theo chỉ định", "note": "Không dùng kéo dài; tránh để con vật liếm."}
+    ],
+    "redFlags": ["Da lở loét, chảy mủ", "Ngứa dữ dội mất ngủ"]
+  },
+  {
+    "id": "bo-chet-ve",
+    "name": "Bọ chét / ve (Fleas & ticks)",
+    "species": ["Chó", "Mèo"],
+    "urgency": "monitor",
+    "symptoms": ["ngứa/gãi nhiều", "rụng lông", "thấy ký sinh trùng ngoài da"],
+    "summary": "Ngoại ký sinh phổ biến; gây ngứa, viêm da và có thể truyền các bệnh khác.",
+    "diagnostics": ["Quan sát lông/da tìm bọ chét, ve hoặc phân bọ chét"],
+    "medications": [
+      {"drug": "Fipronil (nhỏ gáy)", "dose": "theo cân nặng", "route": "bôi ngoài", "frequency": "1 lần/tháng", "note": "An toàn cho chó và mèo."},
+      {"drug": "Isoxazoline (vd afoxolaner)", "dose": "theo cân nặng", "route": "uống", "frequency": "theo nhà sản xuất", "note": "Hiệu quả cao; dùng theo chỉ định bác sĩ."}
+    ],
+    "redFlags": ["Thiếu máu do nhiễm nặng (đặc biệt thú non)", "Lờ đờ, niêm mạc nhợt"]
+  },
+  {
+    "id": "viem-tai-ngoai",
+    "name": "Viêm tai ngoài (Otitis externa)",
+    "species": ["Chó", "Mèo"],
+    "urgency": "monitor",
+    "symptoms": ["lắc đầu", "gãi tai", "tai có mùi/chảy dịch"],
+    "summary": "Nhiễm khuẩn/nấm hoặc ve tai ở ống tai ngoài; dễ tái phát nếu không xử lý nguyên nhân gốc.",
+    "diagnostics": ["Soi tai kiểm tra màng nhĩ", "Soi dịch tai tìm vi khuẩn/nấm/ve"],
+    "medications": [
+      {"drug": "Dung dịch vệ sinh tai", "dose": "vừa đủ", "route": "nhỏ rửa tai", "frequency": "1–2 lần/ngày", "note": "Làm sạch trước khi dùng thuốc điều trị."},
+      {"drug": "Thuốc nhỏ tai kháng khuẩn/kháng nấm", "dose": "theo sản phẩm", "route": "nhỏ tai", "frequency": "theo chỉ định", "note": "CHỈ dùng khi bác sĩ xác nhận màng nhĩ còn nguyên vẹn."}
+    ],
+    "redFlags": ["Đau nhiều, mất thăng bằng", "Nghiêng đầu (nghi viêm tai giữa/trong)"]
+  },
+  {
+    "id": "nhiem-trung-tiet-nieu",
+    "name": "Nhiễm trùng đường tiết niệu (UTI)",
+    "species": ["Chó", "Mèo"],
+    "urgency": "soon",
+    "symptoms": ["tiểu khó/tiểu rắt", "tiểu ra máu", "tiểu nhiều lần", "liếm bộ phận sinh dục"],
+    "summary": "Nhiễm khuẩn bàng quang/niệu đạo. Ở mèo đực, tắc niệu đạo là tình huống cấp cứu.",
+    "diagnostics": ["Xét nghiệm nước tiểu", "Cấy khuẩn nước tiểu", "Siêu âm nếu nghi sỏi/tắc"],
+    "medications": [
+      {"drug": "Amoxicillin-clavulanate", "dose": "12,5–25 mg/kg", "route": "uống (PO)", "frequency": "2 lần/ngày", "note": "Kháng sinh thường dùng; điều chỉnh theo kết quả cấy khuẩn."}
+    ],
+    "redFlags": ["Mèo đực rặn tiểu không ra nước tiểu → tắc niệu, CẤP CỨU ngay"]
+  },
+  {
+    "id": "ho-hap-tren",
+    "name": "Bệnh hô hấp trên (ho cũi chó / cúm mèo)",
+    "species": ["Chó", "Mèo"],
+    "urgency": "soon",
+    "symptoms": ["ho", "hắt hơi", "chảy nước mũi", "chảy nước mắt", "sốt", "bỏ ăn"],
+    "summary": "Nhiễm virus/vi khuẩn đường hô hấp trên. Thường tự khỏi nhưng có thể bội nhiễm vi khuẩn.",
+    "diagnostics": ["Khám lâm sàng", "Xét nghiệm nếu kéo dài hoặc nặng"],
+    "medications": [
+      {"drug": "Doxycycline", "dose": "5 mg/kg (2 lần/ngày) hoặc 10 mg/kg (1 lần/ngày)", "route": "uống (PO)", "frequency": "theo liều", "note": "Khi nghi bội nhiễm vi khuẩn; theo chỉ định bác sĩ."},
+      {"drug": "Chăm sóc hỗ trợ", "dose": "-", "route": "giữ ấm, xông hơi, cho ăn mềm", "frequency": "hàng ngày", "note": "Bảo đảm con vật vẫn ăn uống."}
+    ],
+    "redFlags": ["Khó thở", "Bỏ ăn hoàn toàn", "Sốt cao kéo dài"]
+  },
+  {
+    "id": "nghi-ngo-doc",
+    "name": "Nghi ngộ độc (Suspected poisoning)",
+    "species": ["Chó", "Mèo"],
+    "urgency": "emergency",
+    "symptoms": ["nôn", "co giật", "run rẩy", "chảy nhiều dãi", "lừ đừ/mệt mỏi"],
+    "summary": "Tiếp xúc chất độc (bả chuột, thuốc trừ sâu, chocolate, permethrin ở mèo…). Cần xử lý khẩn cấp.",
+    "diagnostics": ["Xác định chất đã tiếp xúc", "Xét nghiệm máu, chức năng gan/thận"],
+    "medications": [
+      {"drug": "KHÔNG tự gây nôn", "dose": "-", "route": "-", "frequency": "-", "note": "Một số chất gây bỏng nặng hơn khi nôn; chỉ làm theo hướng dẫn bác sĩ."},
+      {"drug": "Đến phòng khám ngay", "dose": "-", "route": "-", "frequency": "-", "note": "Điều trị giải độc/hỗ trợ tùy tác nhân; mang theo mẫu chất nghi độc."}
+    ],
+    "redFlags": ["Co giật", "Khó thở", "Chảy dãi nhiều → cấp cứu ngay lập tức"]
+  },
+  {
+    "id": "giam-bach-cau-meo",
+    "name": "Giảm bạch cầu ở mèo (Feline panleukopenia)",
+    "species": ["Mèo"],
+    "urgency": "emergency",
+    "symptoms": ["nôn", "tiêu chảy", "sốt", "bỏ ăn", "mất nước", "lừ đừ/mệt mỏi"],
+    "summary": "Bệnh do parvovirus ở mèo, rất nguy hiểm với mèo con và lây lan mạnh.",
+    "diagnostics": ["Test nhanh (phản ứng chéo parvo)", "Công thức máu (giảm bạch cầu nặng)"],
+    "medications": [
+      {"drug": "Điều trị hỗ trợ tích cực tại phòng khám", "dose": "theo phác đồ", "route": "truyền dịch, kháng sinh, chống nôn", "frequency": "theo bác sĩ", "note": "KHÔNG tự điều trị. Cách ly với mèo khác."}
+    ],
+    "redFlags": ["Mọi ca nghi ngờ cần đến bác sĩ ngay"]
+  },
+  {
+    "id": "viem-khop",
+    "name": "Viêm khớp / thoái hóa khớp (Osteoarthritis)",
+    "species": ["Chó", "Mèo"],
+    "urgency": "monitor",
+    "symptoms": ["đi khập khiễng", "lười vận động/đau khi chạm"],
+    "summary": "Đau khớp mạn tính do thoái hóa, thường gặp ở thú lớn tuổi hoặc thừa cân.",
+    "diagnostics": ["Khám vận động", "Chụp X-quang khớp"],
+    "medications": [
+      {"drug": "Meloxicam", "dose": "Chó: 0,1 mg/kg (sau liều nạp 0,2 mg/kg)", "route": "uống (PO)", "frequency": "1 lần/ngày", "note": "THẬN TRỌNG ở mèo – chỉ liều rất thấp theo bác sĩ; không dùng khi suy thận/mất nước."},
+      {"drug": "Bổ sung glucosamine / omega-3", "dose": "theo sản phẩm", "route": "uống", "frequency": "hàng ngày", "note": "Hỗ trợ khớp lâu dài."}
+    ],
+    "redFlags": ["Đau cấp, không đi được", "Khớp sưng nóng (nghi chấn thương/nhiễm trùng)"]
+  }
+]
